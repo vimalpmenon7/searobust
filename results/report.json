@@ -1,0 +1,176 @@
+{
+  "leakage_audit": {
+    "random_frame_split": {
+      "test_images": 48,
+      "with_near_duplicate_in_train": 48,
+      "leak_rate": 1.0,
+      "examples": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    "scene_split": {
+      "test_images": 60,
+      "with_near_duplicate_in_train": 0,
+      "leak_rate": 0.0,
+      "examples": []
+    }
+  },
+  "label_audit": {
+    "degenerate": 0,
+    "out_of_bounds": 0,
+    "duplicate_boxes": 0,
+    "empty_images": 0,
+    "objects_per_image_mean": 3.67,
+    "objects_per_image_max": 5
+  },
+  "robustness": {
+    "calm_trained": {
+      "mAP50": {
+        "clean": {
+          "1.0": 0.953
+        },
+        "fog": {
+          "0.33": 0.95,
+          "0.66": 0.017,
+          "1.0": 0.0
+        },
+        "dusk": {
+          "0.33": 0.946,
+          "0.66": 0.95,
+          "1.0": 0.938
+        },
+        "glare": {
+          "0.33": 0.944,
+          "0.66": 0.869,
+          "1.0": 0.77
+        },
+        "noise": {
+          "0.33": 0.952,
+          "0.66": 0.95,
+          "1.0": 0.942
+        },
+        "blur": {
+          "0.33": 0.947,
+          "0.66": 0.935,
+          "1.0": 0.931
+        },
+        "jpeg": {
+          "0.33": 0.938,
+          "0.66": 0.933,
+          "1.0": 0.856
+        },
+        "low_res": {
+          "0.33": 0.951,
+          "0.66": 0.949,
+          "1.0": 0.938
+        }
+      },
+      "clean": 0.953,
+      "worst_corruption": "fog",
+      "worst_mAP50": 0.0
+    },
+    "mixed_trained": {
+      "mAP50": {
+        "clean": {
+          "1.0": 0.95
+        },
+        "fog": {
+          "0.33": 0.947,
+          "0.66": 0.945,
+          "1.0": 0.928
+        },
+        "dusk": {
+          "0.33": 0.936,
+          "0.66": 0.945,
+          "1.0": 0.951
+        },
+        "glare": {
+          "0.33": 0.949,
+          "0.66": 0.95,
+          "1.0": 0.938
+        },
+        "noise": {
+          "0.33": 0.946,
+          "0.66": 0.933,
+          "1.0": 0.915
+        },
+        "blur": {
+          "0.33": 0.951,
+          "0.66": 0.926,
+          "1.0": 0.914
+        },
+        "jpeg": {
+          "0.33": 0.942,
+          "0.66": 0.931,
+          "1.0": 0.854
+        },
+        "low_res": {
+          "0.33": 0.948,
+          "0.66": 0.951,
+          "1.0": 0.934
+        }
+      },
+      "clean": 0.95,
+      "worst_corruption": "jpeg",
+      "worst_mAP50": 0.854
+    }
+  },
+  "failure_buckets_calm_model_on_rough_sea": {
+    "small": {
+      "recall": 0.952,
+      "n": 21
+    },
+    "medium": {
+      "recall": 0.881,
+      "n": 329
+    },
+    "large": {
+      "recall": 1.0,
+      "n": 178
+    },
+    "occluded": {
+      "recall": 0.777,
+      "n": 157
+    },
+    "isolated": {
+      "recall": 0.987,
+      "n": 371
+    },
+    "false_positives": 17
+  },
+  "quantization": {
+    "fp32": {
+      "mAP50": 0.9532,
+      "size_kb": 554.6,
+      "mean_ms": 2.39,
+      "p95_ms": 2.68
+    },
+    "int8": {
+      "mAP50": 0.9518,
+      "size_kb": 155.8,
+      "mean_ms": 0.88,
+      "p95_ms": 1.13
+    },
+    "mAP50_drop": 0.0014,
+    "speedup_int8_vs_fp32": 2.72
+  }
+}

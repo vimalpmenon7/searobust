@@ -1,0 +1,6 @@
+torch>=2.5
+numpy>=1.26
+opencv-python-headless>=4.9
+onnx>=1.15
+onnxruntime>=1.17
+pytest>=8.0
